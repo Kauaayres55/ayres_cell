@@ -1,264 +1,169 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AYRES CELL - Venda de Capinhas de Celular</title>
-    <!-- Google Fonts: Poppins -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayres Importados - Camisas de Times</title>
     <style>
-        /* Reset básico */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
         body {
-            background: #f5f7fa;
-            color: #333;
-            line-height: 1.6;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
         }
-
         header {
-            background-color: #4a90e2;
+            background: #c00;
             color: white;
-            padding: 15px 30px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
         }
-
-        /* Logo com ícone e texto */
-        .logo {
-            display: flex;
-            align-items: center;
-            cursor: default;
+        header h1 {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 28px;
         }
-
-        .logo svg {
-            width: 40px;
-            height: 40px;
-            margin-right: 12px;
-            fill: white;
-            flex-shrink: 0;
-        }
-
-        .logo h1 {
-            font-family: 'Poppins', sans-serif;
-            font-weight: 700;
-            font-size: 2.2rem;
-            letter-spacing: 3px;
-            user-select: none;
-        }
-
         nav {
-            margin-left: auto;
-        }
-
-        nav a {
+            background: #222;
             color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 600;
-            transition: color 0.3s ease;
-            font-family: 'Poppins', sans-serif;
-            font-size: 1rem;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
         }
-
-        nav a:hover {
-            color: #d1e6ff;
-        }
-
-        main {
-            max-width: 1200px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-
-        .intro {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .intro h2 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.9rem;
-            margin-bottom: 10px;
-            color: #222;
-        }
-
-        .intro p {
-            font-size: 1.1rem;
-            color: #666;
-        }
-
-        .products {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-
-        .product-card {
-            background: white;
-            border-radius: 12px;
-            padding: 20px;
-            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-
-        .product-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 25px rgba(0,0,0,0.15);
-        }
-
-        .product-card img {
-            width: 180px;
-            height: 180px;
-            object-fit: contain;
-            margin-bottom: 15px;
-        }
-
-        .product-card h3 {
-            margin-bottom: 8px;
-            color: #4a90e2;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        .product-card p {
-            font-size: 1rem;
-            margin-bottom: 12px;
-            color: #555;
-        }
-
-        .product-card .price {
-            font-weight: 700;
-            color: #27ae60;
-            font-size: 1.2rem;
-            font-family: 'Poppins', sans-serif;
-        }
-
-        .btn-buy {
-            margin-top: 15px;
-            display: inline-block;
-            padding: 10px 25px;
-            background-color: #4a90e2;
-            color: white;
+        nav button {
+            margin: 0 5px;
+            padding: 8px 12px;
             border: none;
-            border-radius: 25px;
+            background: #444;
+            color: white;
             cursor: pointer;
-            font-weight: 600;
-            transition: background-color 0.3s ease;
-            text-decoration: none;
-            font-family: 'Poppins', sans-serif;
         }
-
-        .btn-buy:hover {
-            background-color: #357ABD;
+        nav button:hover {
+            background: #666;
         }
-
-        footer {
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 15px;
+        }
+        .product {
+            background: white;
+            border-radius: 5px;
+            margin: 10px;
+            padding: 10px;
+            width: 200px;
             text-align: center;
-            padding: 20px 0;
-            margin-top: 50px;
-            background-color: #222;
-            color: #ccc;
-            font-size: 0.9rem;
-            font-family: 'Poppins', sans-serif;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
         }
-
-        /* Responsivo */
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                padding: 15px 10px;
-            }
-
-            nav {
-                margin-left: 0;
-                margin-top: 10px;
-            }
-
-            header h1 {
-                font-size: 1.5rem;
-            }
-
-            .product-card img {
-                width: 140px;
-                height: 140px;
-            }
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+        .cart {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+            width: 250px;
+        }
+        .cart h3 {
+            margin-top: 0;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: green;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <header>
-        <div class="logo" aria-label="Logo AYRES CELL">
-            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" focusable="false">
-                <!-- Ícone simples de celular -->
-                <rect x="18" y="6" width="28" height="52" rx="6" ry="6" stroke="white" stroke-width="3" fill="none"/>
-                <circle cx="32" cy="50" r="3" fill="white"/>
-            </svg>
-            <h1>AYRES CELL</h1>
-        </div>
-        <nav>
-            <a href="#produtos">Produtos</a>
-            <a href="#contato">Contato</a>
-        </nav>
-    </header>
 
-    <main>
-        <section class="intro">
-            <h2>Capinhas estilosas para seu celular</h2>
-            <p>Proteja seu aparelho com muito estilo e personalidade! Confira nossas capinhas exclusivas.</p>
-            <img src="https://cdn-icons-png.flaticon.com/512/2462/2462719.png" alt="Ilustração de capinha" width="150" style="margin-top:20px;">
-        </section>
+<header>
+    <h1>🏆 Ayres Importados</h1>
+    <p>Camisas de Times Nacionais e Internacionais</p>
+</header>
 
-        <section id="produtos" class="products">
-            <article class="product-card">
-                <img src="https://images.unsplash.com/photo-1512499617640-c2f9990c5a54?auto=format&fit=crop&w=180&q=80" alt="Capinha Floral">
-                <h3>Capinha Floral</h3>
-                <p>Design delicado com flores coloridas, combina com qualquer estilo.</p>
-                <div class="price">R$ 49,90</div>
-                <a href="#" class="btn-buy">Comprar</a>
-            </article>
+<nav>
+    <button onclick="filterProducts('all')">Todos</button>
+    <button onclick="filterProducts('nacional')">Nacionais</button>
+    <button onclick="filterProducts('internacional')">Internacionais</button>
+</nav>
 
-            <article class="product-card">
-                <img src="https://images.unsplash.com/photo-1580906850794-3d96ee836fc5?auto=format&fit=crop&w=180&q=80" alt="Capinha Transparente">
-                <h3>Capinha Transparente</h3>
-                <p>Leve e resistente, deixa seu celular original em evidência.</p>
-                <div class="price">R$ 39,90</div>
-                <a href="#" class="btn-buy">Comprar</a>
-            </article>
+<div class="products" id="product-list">
+    <div class="product" data-type="nacional">
+        <img src="https://images.tcdn.com.br/img/img_prod/740897/camisa_flamengo_i_2024_2025_torcedor_adidas_masculina_2295_1_4535fcb583a26380cfdf4dc6d9e49a16.jpg" alt="Camisa Flamengo">
+        <h3>Camisa Flamengo 24/25</h3>
+        <p>R$ 249,90</p>
+        <button onclick="addToCart('Camisa Flamengo', 249.90)">Adicionar</button>
+    </div>
+    <div class="product" data-type="nacional">
+        <img src="https://cdn.awsli.com.br/600x450/1811/1811738/produto/251748313/camisa-palmeiras-home-2023-2024-torcedor-bvrmtg.jpg" alt="Camisa Palmeiras">
+        <h3>Camisa Palmeiras 23/24</h3>
+        <p>R$ 229,90</p>
+        <button onclick="addToCart('Camisa Palmeiras', 229.90)">Adicionar</button>
+    </div>
+    <div class="product" data-type="internacional">
+        <img src="https://acdn.mitiendanube.com/stores/001/441/910/products/camisa-psg-i-2024-25-11-f6aa51666fcd71a77a17206375811159-1024-1024.jpg" alt="Camisa PSG">
+        <h3>Camisa PSG 24/25</h3>
+        <p>R$ 269,90</p>
+        <button onclick="addToCart('Camisa PSG', 269.90)">Adicionar</button>
+    </div>
+    <div class="product" data-type="internacional">
+        <img src="https://acdn.mitiendanube.com/stores/001/441/910/products/camisa-real-madrid-i-2024-25-2-0a9311d0136313b6d317206376276528-1024-1024.jpg" alt="Camisa Real Madrid">
+        <h3>Camisa Real Madrid 24/25</h3>
+        <p>R$ 279,90</p>
+        <button onclick="addToCart('Camisa Real Madrid', 279.90)">Adicionar</button>
+    </div>
+</div>
 
-            <article class="product-card">
-                <img src="https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=180&q=80" alt="Capinha Estampada">
-                <h3>Capinha Estampada</h3>
-                <p>Várias estampas modernas para escolher a sua favorita.</p>
-                <div class="price">R$ 54,90</div>
-                <a href="#" class="btn-buy">Comprar</a>
-            </article>
+<div class="cart" id="cart">
+    <h3>Carrinho</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: R$ 0,00</p>
+    <button onclick="checkout()">Ir para pagamento</button>
+</div>
 
-            <article class="product-card">
-                <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=180&q=80" alt="Capinha Personalizada">
-                <h3>Capinha Personalizada</h3>
-                <p>Envie sua foto ou desenho e tenha uma capinha única.</p>
-                <div class="price">R$ 79,90</div>
-                <a href="#" class="btn-buy">Comprar</a>
-            </article>
-        </section>
+<a class="whatsapp" href="http://wa.me//5521965838821" target="_blank">WhatsApp</a>
 
-        <section id="contato" style="margin-top: 60px; text-align:center;">
-            <h2>Fale conosco</h2>
-            <p>Quer tirar dúvidas ou fazer um pedido especial? Envie uma mensagem para nosso WhatsApp:</p>
-            <a href="http://wa.me//5521965838821" target="_blank" class="btn-buy" style="background-color: #25D366;">WhatsApp</a>
-        </section>
-    </main>
+<script>
+    let cart = [];
+    function filterProducts(type) {
+        document.querySelectorAll('.product').forEach(product => {
+            if (type === 'all' || product.dataset.type === type) {
+                product.style.display = 'block';
+            } else {
+                product.style.display = 'none';
+            }
+        });
+    }
+    function addToCart(name, price) {
+        cart.push({ name, price });
+        updateCart();
+    }
+    function updateCart() {
+        let cartItems = document.getElementById('cart-items');
+        cartItems.innerHTML = '';
+        let total = 0;
+        cart.forEach(item => {
+            let li = document.createElement('li');
+            li.textContent = `${item.name} - R$ ${item.price.toFixed(2)}`;
+            cartItems.appendChild(li);
+            total += item.price;
+        });
+        document.getElementById('cart-total').textContent = `Total: R$ ${total.toFixed(2)}`;
+    }
+    function checkout() {
+        alert('Redirecionando para pagamento...');
+        window.location.href = 'https://seu-link-de-pagamento.com';
+    }
+</script>
 
-    <footer>
-        &copy; 2025 AYRES CELL. Todos os direitos reservados.
-    </footer>
 </body>
 </html>
