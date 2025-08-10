@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AYRES CELL - Venda de Capinhas de Celular</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Logo com ícone e texto */
+        .logo {
+            display: flex;
+            align-items: center;
+            cursor: default;
+        }
+
+        .logo svg {
+            width: 40px;
+            height: 40px;
+            margin-right: 12px;
+            fill: white;
+            flex-shrink: 0;
+        }
+
+        .logo h1 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 2.2rem;
+            letter-spacing: 3px;
+            user-select: none;
+        }
+
+        nav {
+            margin-left: auto;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            color: #d1e6ff;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.9rem;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .intro p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 8px;
+            color: #4a90e2;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .product-card p {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            color: #555;
+        }
+
+        .product-card .price {
+            font-weight: 700;
+            color: #27ae60;
+            font-size: 1.2rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-buy {
+            margin-top: 15px;
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-buy:hover {
+            background-color: #357ABD;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            background-color: #222;
+            color: #ccc;
+            font-size: 0.9rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Responsivo */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                padding: 15px 10px;
+            }
+
+            nav {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .product-card img {
+                width: 140px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo" aria-label="Logo AYRES CELL">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" focusable="false">
+                <!-- Ícone simples de celular -->
+                <rect x="18" y="6" width="28" height="52" rx="6" ry="6" stroke="white" stroke-width="3" fill="none"/>
+                <circle cx="32" cy="50" r="3" fill="white"/>
+            </svg>
+            <h1>AYRES CELL</h1>
+        </div>
+        <nav>
+            <a href="#produtos">Produtos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Capinhas estilosas para seu celular</h2>
+            <p>Proteja seu aparelho com muito estilo e personalidade! Confira nossas capinhas exclusivas.</p>
+            <img src="https://cdn-icons-png.flaticon.com/512/2462/2462719.png" alt="Ilustração de capinha" width="150" style="margin-top:20px;">
+        </section>
+
+        <section id="produtos" class="products">
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1512499617640-c2f9990c5a54?auto=format&fit=crop&w=180&q=80" alt="Capinha Floral">
+                <h3>Capinha Floral</h3>
+                <p>Design delicado com flores coloridas, combina com qualquer estilo.</p>
+                <div class="price">R$ 49,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1580906850794-3d96ee836fc5?auto=format&fit=crop&w=180&q=80" alt="Capinha Transparente">
+                <h3>Capinha Transparente</h3>
+                <p>Leve e resistente, deixa seu celular original em evidência.</p>
+                <div class="price">R$ 39,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=180&q=80" alt="Capinha Estampada">
+                <h3>Capinha Estampada</h3>
+                <p>Várias estampas modernas para escolher a sua favorita.</p>
+                <div class="price">R$ 54,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=180&q=80" alt="Capinha Personalizada">
+                <h3>Capinha Personalizada</h3>
+                <p>Envie sua foto ou desenho e tenha uma capinha única.</p>
+                <div class="price">R$ 79,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </article>
+        </section>
+
+        <section id="contato" style="margin-top: 60px; text-align:center;">
+            <h2>Fale conosco</h2>
+            <p>Quer tirar dúvidas ou fazer um pedido especial? Envie uma mensagem para nosso WhatsApp:</p>
+            <a href="http://wa.me//5521965838821" target="_blank" class="btn-buy" style="background-color: #25D366;">WhatsApp</a>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 AYRES CELL. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
